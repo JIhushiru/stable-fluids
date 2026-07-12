@@ -1,0 +1,26 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+
+# Deploy
+.vercel
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Local assistant state (internal conversational context, not for collaborators)
+CLAUDE.md
+.claude/
+
+# Logs
+logs
+*.log
+npm-debug.log*
